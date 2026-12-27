@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "00. EpiGen Now — 후성유전 업계 소식",
+    "description": "전 세계와 한국의 후성유전학 · 크로마틴 · 뉴클레오솜 분야 주요 기업, 연구, 벤처, 학회, 지원사업 이슈를 국가별 배지와 한글 요약, 원문 출처 링크와 함께 정리합니다.",
+    "updated_at": "2026-12-28",
+    "version": 1
+  },
+  "items": [
+    {
+      "id": "global-2026-12-10-epicrispr-spac",
+      "region": "global",
+      "country_code": "US",
+      "country_label": "미국",
+      "category": "clinical_ma",
+      "category_label": "임상 · M&A",
+      "date": "2026-12-10",
+      "title": "Epicrispr, SPAC 합병 나스닥 상장 추진 및 EPI-321 임상 데이터 발표",
+      "title_en": "Epicrispr to Pursue Nasdaq Listing via SPAC Merger and Reports EPI-321 Clinical Data",
+      "title_ja": "Epicrispr、SPAC合併によるナスダック上場を推進しEPI-321臨床データを発表",
+      "summary_ko": "에피크리스퍼 바이오테크놀로지스는 FSHD 치료제 EPI-321의 임상 1/2상 6개월 데이터에서 근량·근력 개선과 중대 이상반응 없음을 확인하고, SPAC(Rainier Acquisition)과 합병해 최대 약 2억 200만 달러 조달 및 나스닥 상장을 목표로 한다고 발표했습니다.",
+      "summary_en": "Epicrispr Biotechnologies reported that 6-month data from its Phase 1/2 trial of EPI-321 for FSHD showed improvements in muscle mass and strength with no serious adverse events, and plans to merge with SPAC Rainier Acquisition to raise up to approximately $202 million and list on Nasdaq.",
+      "summary_ja": "Epicrispr Biotechnologiesは、FSHD治療薬EPI-321の第1/2相試験6か月データで筋肉量・筋力の改善と重篤な有害事象がないことを確認し、SPAC（Rainier Acquisition）との合併により最大約2億200万ドルの調達とナスダック上場を目指すと発表しました。",
+      "source_name": "Epicrispr Biotechnologies",
+      "source_url": "https://epicrispr.com/epicrispr-biotechnologies-and-rainier-acquisition-corporation-announcebusiness-combination-agreement-to-create-a-leading-publicly-traded-epigenetic-medicines-company/",
+      "featured": true
+    },
+    {
+      "id": "global-2026-12-15-volitionrx-nuropi",
+      "region": "global",
+      "country_code": "BE",
+      "country_label": "벨기에",
+      "category": "clinical_diag",
+      "category_label": "임상 · 진단",
+      "date": "2026-12-15",
+      "title": "VolitionRx, 중환자 1,000명 대상 H3.1 뉴클레오솜 NUROPI 임상 진입",
+      "title_en": "VolitionRx Enters NUROPI Study of H3.1 Nucleosome Test in 1,000 Critically Ill Patients",
+      "title_ja": "VolitionRx、集中治療患者1,000名を対象にH3.1ヌクレオソームNUROPI臨床試験へ",
+      "summary_ko": "볼리션은 브뤼셀대학교병원(HUB) 성인 중환자 1,000명을 대상으로 순환 H3.1 뉴클레오솜을 측정하는 NUROPI 전향적 임상을 시작해, 72시간 내 악화 식별 및 사망률 평가와 향후 치료제 환자 선별 바이오마커 가능성을 평가합니다.",
+      "summary_en": "Volition has begun the prospective NUROPI study measuring circulating H3.1 nucleosomes in 1,000 adult critically ill patients at Brussels University Hospital (HUB) to evaluate identification of deterioration within 72 hours and mortality, and the test's potential as a biomarker for selecting patients for treatment.",
+      "summary_ja": "Volitionは、ブリュッセル大学病院（HUB）の成人集中治療患者1,000名を対象に、血中H3.1ヌクレオソームを測定する前向き臨床試験NUROPIを開始しました。72時間以内の悪化予測と死亡率評価、さらに治療薬の患者選別バイオマーカーとしての可能性を評価します。",
+      "source_name": "SaveTicker / VolitionRx",
+      "source_url": "https://www.saveticker.com/news/news_295683",
+      "featured": true
+    },
+    {
+      "id": "global-2026-12-08-aitia-dana-farber",
+      "region": "global",
+      "country_code": "US",
+      "country_label": "미국",
+      "category": "research_ai",
+      "category_label": "연구협력 · AI",
+      "date": "2026-12-08",
+      "title": "Aitia × 다나-파버 암연구소, 후성유전 항암제 바이오마커 규명 협력",
+      "title_en": "Aitia and Dana-Farber Cancer Institute to Collaborate on Biomarkers for Epigenetic Cancer Therapies",
+      "title_ja": "Aitiaとダナ・ファーバー癌研究所、エピジェネティック抗癌剤のバイオマーカー特定で協力",
+      "summary_ko": "인과 AI 기업 Aitia와 다나-파버 암연구소는 교모세포종·췌장암·대장암 환자 샘플을 활용해 BET, EZH2, HDAC6, PRMT5 등 후성유전학 표적 항암제의 반응 바이오마커와 내성 기전을 규명하기 위한 연구 협력을 체결했습니다.",
+      "summary_en": "Causal AI company Aitia and Dana-Farber Cancer Institute have entered a research collaboration using glioblastoma, pancreatic and colorectal cancer patient samples to identify response biomarkers and resistance mechanisms for epigenetic therapies targeting BET, EZH2, HDAC6 and PRMT5.",
+      "summary_ja": "因果AI企業Aitiaとダナ・ファーバー癌研究所は、膠芽腫・膵臓癌・大腸癌の患者サンプルを用いて、BET、EZH2、HDAC6、PRMT5などエピジェネティック標的抗癌剤の反応バイオマーカーと耐性機構を解明する研究協力を締結しました。",
+      "source_name": "Aitia",
+      "source_url": "https://www.aitia.com/aitia-enters-research-collaboration-to-identify-patient-response-biomarkers-to-epigenetics-based-treatments-for-multiple-cancers/",
+      "featured": false
+    },
+    {
+      "id": "global-2026-12-10-tune-k36-nchroma",
+      "region": "global",
+      "country_code": "GL",
+      "country_label": "글로벌",
+      "category": "industry_trend",
+      "category_label": "산업 · 동향",
+      "date": "2026-12-10",
+      "title": "튠테라퓨틱스·K36 임상 성과 vs nChroma 구조조정, 파이프라인 명암",
+      "title_en": "Tune Therapeutics and K36 Clinical Wins vs. nChroma Restructuring: Diverging Epigenomic Pipelines",
+      "title_ja": "Tune Therapeutics・K36の臨床成果とnChromaのリストラ、明暗分かれるパイプライン",
+      "summary_ko": "튠테라퓨틱스의 TUNE-401은 만성 B형간염 1b/2a상에서 바이오마커 95~100% 억제 효과를 보였고 K36의 KTX-1001 등도 임상에서 양호한 결과를 보인 반면, nChroma Bio는 후보물질 임상을 중단하고 구조조정을 발표했습니다.",
+      "summary_en": "Tune Therapeutics' TUNE-401 showed 95–100% biomarker suppression in a Phase 1b/2a trial for chronic hepatitis B and K36's KTX-1001 also posted favorable clinical results, while nChroma Bio announced it is discontinuing clinical work on its candidate and restructuring.",
+      "summary_ja": "Tune TherapeuticsのTUNE-401は慢性B型肝炎の第1b/2a相でバイオマーカーを95〜100%抑制する効果を示し、K36のKTX-1001なども良好な臨床結果を出した一方、nChroma Bioは候補物質の臨床中止とリストラを発表しました。",
+      "source_name": "GEN (Genetic Engineering News)",
+      "source_url": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
+      "featured": false
+    }
+  ],
+  "korea_items": []
+}
