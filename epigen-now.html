@@ -121,7 +121,7 @@
         }
         .en-hero-row { display: flex; flex-direction: column; gap: 20px; }
         @media (min-width: 980px) {
-            .en-hero-row { flex-direction: row; justify-content: space-between; align-items: flex-end; gap: 32px; }
+            .en-hero-row { flex-direction: row; justify-content: flex-start; align-items: flex-end; gap: 32px; }
         }
         .en-hero h1 {
             font-size: clamp(27px, 4.6vw, 40px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.16;
@@ -131,16 +131,7 @@
             background: linear-gradient(90deg, #818CF8, #C084FC, #22D3EE);
             -webkit-background-clip: text; background-clip: text; color: transparent;
         }
-        .en-hero-desc { font-size: 14.5px; color: rgba(226,232,240,0.88); line-height: 1.65; max-width: 680px; margin: 0; }
-        .en-meta {
-            background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
-            border-radius: 14px; padding: 13px 16px; font-size: 12px; line-height: 1.5;
-            color: rgba(226,232,240,0.92); flex-shrink: 0;
-        }
-        @media (min-width: 980px) { .en-meta { min-width: 252px; } }
-        .en-meta-row { display: flex; align-items: baseline; gap: 6px; padding: 2px 0; }
-        .en-meta-row .k { color: #67E8F9; font-weight: 800; white-space: nowrap; }
-        .en-meta-row .v { color: #E2E8F0; font-weight: 600; }
+        .en-hero-desc { font-size: 14.5px; color: rgba(226,232,240,0.88); line-height: 1.65; max-width: 720px; margin: 0; }
 
         .en-main { padding: 24px 0 52px; }
         .en-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; margin-bottom: 6px; }
@@ -420,12 +411,6 @@
                             <span class="en-cta-note" data-en="heroCtaNote">매월 1일·15일 발행</span>
                         </div>
                     </div>
-                    <div class="en-meta" aria-label="page information">
-                        <div class="en-meta-row"><span class="k" data-en="metaUpdated">업데이트</span><span class="v" id="metaUpdated">2026-12-28</span></div>
-                        <div class="en-meta-row"><span class="k" data-en="metaOverseas">해외 원문</span><span class="v" data-en="metaOverseasVal">한글 요약 포함</span></div>
-                        <div class="en-meta-row"><span class="k" data-en="metaKorea">한국 섹션</span><span class="v" data-en="metaKoreaVal">별도 분리 운영</span></div>
-                        <div class="en-meta-row"><span class="k" data-en="metaPolicy">게시 기준</span><span class="v" data-en="metaPolicyVal">검토·채택 항목만</span></div>
-                    </div>
                 </div>
             </div>
         </section>
@@ -448,7 +433,6 @@
                 <section id="overseas" class="en-section" aria-labelledby="secGlobalTitle">
                     <div class="en-sec-head">
                         <h2 id="secGlobalTitle"><span class="en-sec-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.7 2.7 15.3 0 18M12 3c-2.7 2.7-2.7 15.3 0 18"/></svg></span><span data-en="secGlobalTitle">해외 후성유전학 동향</span></h2>
-                        <span class="en-sec-sub" data-en="secGlobalSub">검증된 해외 후성유전학 소식 · 한글 요약 포함</span>
                     </div>
                     <div id="globalGrid" class="en-grid"></div>
                     <div id="globalEmpty" class="en-empty" hidden data-en="emptyGlobal">선택한 조건에 맞는 해외 소식이 아직 없습니다.</div>
@@ -463,7 +447,7 @@
                     <div id="koreaGrid" class="en-grid"></div>
                     <div id="koreaNotice" class="en-notice">
                         <span class="en-badge is-kr"><span class="code">KR</span><span class="sep">·</span><span data-en="krWord">한국</span></span>
-                        <p class="en-notice-text" data-en="krNotice">매일 아침 수집되는 국내 산업 · 학회 · 기업 · 기술 · 벤처 · 연구 · 대학 소식 중 검토·채택된 항목이 이곳에 게시됩니다.</p>
+                        <p class="en-notice-text" data-en="krNotice">국내 산업 · 학회 · 기업 · 기술 · 벤처 · 연구 · 대학 주요 소식을 알려드립니다.</p>
                     </div>
                 </section>
 
@@ -530,13 +514,6 @@
                 heroBadge: "NEW CORNER",
                 heroTitleRest: " — 후성유전 업계 소식",
                 heroDesc: "전 세계와 한국의 후성유전학 · 크로마틴 · 뉴클레오솜 분야 주요 기업, 연구, 벤처, 학회, 지원사업 이슈를 국가별 배지와 한글 요약, 원문 출처 링크와 함께 큐레이션합니다.",
-                metaUpdated: "업데이트",
-                metaOverseas: "해외 원문",
-                metaOverseasVal: "한글 요약 포함",
-                metaKorea: "한국 섹션",
-                metaKoreaVal: "별도 분리 운영",
-                metaPolicy: "게시 기준",
-                metaPolicyVal: "검토·채택 항목만",
                 tabAll: "전체 보기",
                 tabGlobal: "해외 소식",
                 tabKr: "한국 소식",
@@ -549,11 +526,10 @@
                 catClinical: "임상·진단",
                 catIndustry: "산업·동향",
                 secGlobalTitle: "해외 후성유전학 동향",
-                secGlobalSub: "검증된 해외 후성유전학 소식 · 한글 요약 포함",
                 secKrTitle: "한국 후성유전학 동향",
                 secKrSub: "산업 · 학회 · 기업 · 기술 · 벤처 · 연구 · 대학",
                 krWord: "한국",
-                krNotice: "매일 아침 수집되는 국내 산업 · 학회 · 기업 · 기술 · 벤처 · 연구 · 대학 소식 중 검토·채택된 항목이 이곳에 게시됩니다.",
+                krNotice: "국내 산업 · 학회 · 기업 · 기술 · 벤처 · 연구 · 대학 주요 소식을 알려드립니다.",
                 emptyGlobal: "선택한 조건에 맞는 해외 소식이 아직 없습니다.",
                 sourceLabel: "출처",
                 readMore: "원문 보기 →",
@@ -582,13 +558,6 @@
                 heroBadge: "NEW CORNER",
                 heroTitleRest: " — Epigenetics Industry News",
                 heroDesc: "Curated epigenetics, chromatin and nucleosome news from around the world and Korea — companies, research, ventures, societies and funding programs — with country badges, concise summaries and links to the original sources.",
-                metaUpdated: "Updated",
-                metaOverseas: "Global sources",
-                metaOverseasVal: "Summaries included",
-                metaKorea: "Korea section",
-                metaKoreaVal: "Kept separate",
-                metaPolicy: "Posting rule",
-                metaPolicyVal: "Reviewed & selected only",
                 tabAll: "All",
                 tabGlobal: "Global",
                 tabKr: "Korea",
@@ -601,11 +570,10 @@
                 catClinical: "Clinical & Diagnostics",
                 catIndustry: "Industry & Trends",
                 secGlobalTitle: "Global Epigenetics News",
-                secGlobalSub: "Verified global epigenetics news · summaries included",
                 secKrTitle: "Korea Epigenetics News",
                 secKrSub: "Industry · Societies · Companies · Tech · Ventures · Research · Universities",
                 krWord: "Korea",
-                krNotice: "Items reviewed and selected from Korean industry, society, company, technology, venture, research and university news collected each morning will be posted here.",
+                krNotice: "Key updates from Korea's industry, academic societies, companies, technology, startups, research, and universities will be shared here.",
                 emptyGlobal: "No global news matches the selected filters yet.",
                 sourceLabel: "Source",
                 readMore: "Read original →",
@@ -634,13 +602,6 @@
                 heroBadge: "NEW CORNER",
                 heroTitleRest: " — エピジェネティクス業界ニュース",
                 heroDesc: "世界と韓国のエピジェネティクス・クロマチン・ヌクレオソーム分野における主要企業、研究、ベンチャー、学会、支援事業の動向を、国別バッジと要約、原文リンクとともにまとめています。",
-                metaUpdated: "更新",
-                metaOverseas: "海外原文",
-                metaOverseasVal: "要約付き",
-                metaKorea: "韓国セクション",
-                metaKoreaVal: "別枠で運営",
-                metaPolicy: "掲載基準",
-                metaPolicyVal: "精査・採用済みのみ",
                 tabAll: "すべて",
                 tabGlobal: "海外",
                 tabKr: "韓国",
@@ -653,11 +614,10 @@
                 catClinical: "臨床・診断",
                 catIndustry: "産業・動向",
                 secGlobalTitle: "海外エピジェネティクス動向",
-                secGlobalSub: "精査済みの海外動向・要約付き",
                 secKrTitle: "韓国エピジェネティクス動向",
                 secKrSub: "産業 · 学会 · 企業 · 技術 · ベンチャー · 研究 · 大学",
                 krWord: "韓国",
-                krNotice: "毎朝収集される韓国の産業・学会・企業・技術・ベンチャー・研究・大学のニュースのうち、精査・採用された項目がここに掲載されます。",
+                krNotice: "韓国内の産業・学会・企業・技術・ベンチャー・研究・大学の主要ニュースをお知らせします。",
                 emptyGlobal: "選択した条件に合う海外ニュースはまだありません。",
                 sourceLabel: "出典",
                 readMore: "原文を見る →",
