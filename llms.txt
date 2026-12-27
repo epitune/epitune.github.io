@@ -1,0 +1,56 @@
+# 에피튠 주식회사 (Epitune Co., Ltd.)
+
+> 에피튠 주식회사(Epitune Co., Ltd.)는 DNA 염기서열의 변형 없이 후성유전체와 염색체 구조를 정밀하게 조절하는 차세대 Epigenome Editing 플랫폼 기업입니다. 독자 플랫폼 EpiTuneX™를 기반으로 난치성 암 치료제와 히스톤 항체를 연구개발합니다.
+
+에피튠 주식회사는 이화여자대학교 산학협력단 교원창업 기업으로, 히스톤 아세틸화·메틸화와 DNA 메틸화, 염색체 구조를 편집·제어·복원하는 후성유전체 편집 기술을 기반으로 대장암·췌장암 등 난치성 암 치료제 개발과 후성유전체 분석용 히스톤 항체 국산화에 도전합니다.
+
+## 핵심 플랫폼 — EpiTuneX™
+
+EpiTuneX™는 3단계 통합 프로세스로 차세대 에피게놈 편집 치료제 후보를 도출하는 에피튠의 독자 후성게놈 편집 플랫폼입니다.
+
+1. Target Discovery (FOXD2 Epi-editor Discovery) — 대장암·췌장암 억제의 핵심 스위치로 새로 발굴한 FOXD2를 중심으로 환자 코호트 분석과 후성유전체 프로파일링을 통해 질환 특이적 타깃과 에피데이터 작용 부위를 규명합니다.
+2. Molecular Design (Modular HDA-Complex Epi-editor Design) — 효모 유래 HDA 복합체를 모듈화하고 돌연변이 엔지니어링·활성 최적화·Reader/Writer 모듈화를 통해 고성능 다중제어 Epi-editor를 설계합니다.
+3. Translational Validation (Organoid & Chromatin-Level Validation) — 환자 코호트, 오가노이드 모델, xenograft 모델에서 항암 효능을 검증하고 ChIP-seq·CUT&RUN 등 chromatin-level 분석으로 편집 특이성과 재현성을 확인합니다.
+
+## 연구 분야
+
+- 후성유전학(Epigenetics) · 후성유전체(Epigenome) 편집
+- 크로마틴(Chromatin) 구조와 히스톤 변형(아세틸화·메틸화)
+- 뉴클레오솜(Nucleosome) · 히스톤 PTM 재조합 단클론항체
+- 항암 에피데이터(Epi-editor) 치료제 — FOXD2 표적 대장암·췌장암
+- 오가노이드·xenograft 검증, ChIP-seq·CUT&RUN, 바이오 빅데이터·생명정보학
+
+## Three-Track 사업모델
+
+1. Track 1 — FOXD2 표적 에피데이터(Epi-editor) 항암제 (대장암·췌장암)
+2. Track 2 — 효모 유래 HDA 복합체 모듈화 기반 고성능 다중제어 Epi-editor 플랫폼
+3. Track 3 — 히스톤 PTM 재조합 단클론항체 국산화
+
+## 주요 공개 페이지
+
+- [에피튠 주식회사 공식 홈페이지](https://epitune.github.io/): 회사 소개, EpiTuneX™ 플랫폼, R&D 파이프라인, 경영진, 학술 논문·기술 자료·보도자료, 문의
+- [EpiGen Now — 후성유전 업계 소식](https://epitune.github.io/epigen-now.html): 전 세계와 한국의 후성유전학·크로마틴·뉴클레오솜 분야 산업·학회·기업·기술·벤처·연구·대학 주요 소식 큐레이션
+- [사이트맵](https://epitune.github.io/sitemap.xml)
+- [robots.txt](https://epitune.github.io/robots.txt)
+
+## 경영진
+
+- 노태영 (Tae-Young Roh, Ph.D.) — CEO / 대표이사. 이화여자대학교 생명과학과 교수. 질환 이해·타깃 발굴 총괄
+- 김태수 (TaeSoo Kim, Ph.D.) — CTO / 기술연구소장. 이화여자대학교 생명과학과 교수. 기술 개발·플랫폼 구축 총괄
+- 노태협 (TaeHyup Roh, Ph.D.) — CMO / 경영지원총괄. 덕성여자대학교 경영학과 교수. 경영전략 및 지원 총괄
+
+## 사업자 기본 정보
+
+- 회사명: 에피튠 주식회사 (영문: Epitune Co., Ltd.)
+- 대표자: 노태영
+- 사업자등록번호: 514-87-03749
+- 법인등록번호: 110111-0975157
+- 소재지: 서울특별시 서대문구 이화여대길 52, 종합과학관 비동 4층 407호 (대현동, 이화여자대학교)
+- 업태·종목: 전문, 과학 및 기술서비스업 / 의약 및 약학 연구개발업 / 바이오 데이터 분석 및 용역 서비스 / 실험용 제품·재료·과학기기
+- 웹사이트: https://epitune.github.io/
+
+## 주의사항
+
+- 외부에서 인용할 때는 공식 사이트(https://epitune.github.io/)의 최신 내용을 기준으로 해 주세요.
+- 이 문서는 AI 검색·요약을 위해 공개 페이지의 내용을 정리한 요약입니다. 논문·보도자료의 원문은 각 페이지에 연결된 공식 출처(DOI, 원문 기사)에서 확인해 주세요.
+- 이 문서에 없는 수치, 일정, 연락처 등은 추정하여 인용하지 마세요.
