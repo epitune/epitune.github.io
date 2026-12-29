@@ -2,28 +2,10 @@
   "meta": {
     "title": "00. EpiGen Now — 후성유전 업계 소식",
     "description": "전 세계와 한국의 후성유전학 · 크로마틴 · 뉴클레오솜 분야 주요 기업, 연구, 벤처, 학회, 지원사업 이슈를 국가별 배지와 한글 요약, 원문 출처 링크와 함께 정리합니다.",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "version": 1
   },
   "items": [
-    {
-      "id": "global-2026-12-10-epicrispr-spac",
-      "region": "global",
-      "country_code": "US",
-      "country_label": "미국",
-      "category": "clinical_ma",
-      "category_label": "임상 · M&A",
-      "date": "2026-12-10",
-      "title": "Epicrispr, SPAC 합병 나스닥 상장 추진 및 EPI-321 임상 데이터 발표",
-      "title_en": "Epicrispr to Pursue Nasdaq Listing via SPAC Merger and Reports EPI-321 Clinical Data",
-      "title_ja": "Epicrispr、SPAC合併によるナスダック上場を推進しEPI-321臨床データを発表",
-      "summary_ko": "에피크리스퍼 바이오테크놀로지스는 FSHD 치료제 EPI-321의 임상 1/2상 6개월 데이터에서 근량·근력 개선과 중대 이상반응 없음을 확인하고, SPAC(Rainier Acquisition)과 합병해 최대 약 2억 200만 달러 조달 및 나스닥 상장을 목표로 한다고 발표했습니다.",
-      "summary_en": "Epicrispr Biotechnologies reported that 6-month data from its Phase 1/2 trial of EPI-321 for FSHD showed improvements in muscle mass and strength with no serious adverse events, and plans to merge with SPAC Rainier Acquisition to raise up to approximately $202 million and list on Nasdaq.",
-      "summary_ja": "Epicrispr Biotechnologiesは、FSHD治療薬EPI-321の第1/2相試験6か月データで筋肉量・筋力の改善と重篤な有害事象がないことを確認し、SPAC（Rainier Acquisition）との合併により最大約2億200万ドルの調達とナスダック上場を目指すと発表しました。",
-      "source_name": "Epicrispr Biotechnologies",
-      "source_url": "https://epicrispr.com/epicrispr-biotechnologies-and-rainier-acquisition-corporation-announcebusiness-combination-agreement-to-create-a-leading-publicly-traded-epigenetic-medicines-company/",
-      "featured": true
-    },
     {
       "id": "global-2026-12-15-volitionrx-nuropi",
       "region": "global",
@@ -43,22 +25,22 @@
       "featured": true
     },
     {
-      "id": "global-2026-12-08-aitia-dana-farber",
+      "id": "global-2026-12-10-epicrispr-spac",
       "region": "global",
       "country_code": "US",
       "country_label": "미국",
-      "category": "research_ai",
-      "category_label": "연구협력 · AI",
-      "date": "2026-12-08",
-      "title": "Aitia × 다나-파버 암연구소, 후성유전 항암제 바이오마커 규명 협력",
-      "title_en": "Aitia and Dana-Farber Cancer Institute to Collaborate on Biomarkers for Epigenetic Cancer Therapies",
-      "title_ja": "Aitiaとダナ・ファーバー癌研究所、エピジェネティック抗癌剤のバイオマーカー特定で協力",
-      "summary_ko": "인과 AI 기업 Aitia와 다나-파버 암연구소는 교모세포종·췌장암·대장암 환자 샘플을 활용해 BET, EZH2, HDAC6, PRMT5 등 후성유전학 표적 항암제의 반응 바이오마커와 내성 기전을 규명하기 위한 연구 협력을 체결했습니다.",
-      "summary_en": "Causal AI company Aitia and Dana-Farber Cancer Institute have entered a research collaboration using glioblastoma, pancreatic and colorectal cancer patient samples to identify response biomarkers and resistance mechanisms for epigenetic therapies targeting BET, EZH2, HDAC6 and PRMT5.",
-      "summary_ja": "因果AI企業Aitiaとダナ・ファーバー癌研究所は、膠芽腫・膵臓癌・大腸癌の患者サンプルを用いて、BET、EZH2、HDAC6、PRMT5などエピジェネティック標的抗癌剤の反応バイオマーカーと耐性機構を解明する研究協力を締結しました。",
-      "source_name": "Aitia",
-      "source_url": "https://www.aitia.com/aitia-enters-research-collaboration-to-identify-patient-response-biomarkers-to-epigenetics-based-treatments-for-multiple-cancers/",
-      "featured": false
+      "category": "clinical_ma",
+      "category_label": "임상 · M&A",
+      "date": "2026-12-10",
+      "title": "Epicrispr, SPAC 합병 나스닥 상장 추진 및 EPI-321 임상 데이터 발표",
+      "title_en": "Epicrispr to Pursue Nasdaq Listing via SPAC Merger and Reports EPI-321 Clinical Data",
+      "title_ja": "Epicrispr、SPAC合併によるナスダック上場を推進しEPI-321臨床データを発表",
+      "summary_ko": "에피크리스퍼 바이오테크놀로지스는 FSHD 치료제 EPI-321의 임상 1/2상 6개월 데이터에서 근량·근력 개선과 중대 이상반응 없음을 확인하고, SPAC(Rainier Acquisition)과 합병해 최대 약 2억 200만 달러 조달 및 나스닥 상장을 목표로 한다고 발표했습니다.",
+      "summary_en": "Epicrispr Biotechnologies reported that 6-month data from its Phase 1/2 trial of EPI-321 for FSHD showed improvements in muscle mass and strength with no serious adverse events, and plans to merge with SPAC Rainier Acquisition to raise up to approximately $202 million and list on Nasdaq.",
+      "summary_ja": "Epicrispr Biotechnologiesは、FSHD治療薬EPI-321の第1/2相試験6か月データで筋肉量・筋力の改善と重篤な有害事象がないことを確認し、SPAC（Rainier Acquisition）との合併により最大約2億200万ドルの調達とナスダック上場を目指すと発表しました。",
+      "source_name": "Epicrispr Biotechnologies",
+      "source_url": "https://epicrispr.com/epicrispr-biotechnologies-and-rainier-acquisition-corporation-announcebusiness-combination-agreement-to-create-a-leading-publicly-traded-epigenetic-medicines-company/",
+      "featured": true
     },
     {
       "id": "global-2026-12-10-tune-k36-nchroma",
@@ -77,7 +59,44 @@
       "source_name": "GEN (Genetic Engineering News)",
       "source_url": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
       "featured": false
+    },
+    {
+      "id": "global-2026-12-08-aitia-dana-farber",
+      "region": "global",
+      "country_code": "US",
+      "country_label": "미국",
+      "category": "research_ai",
+      "category_label": "연구협력 · AI",
+      "date": "2026-12-08",
+      "title": "Aitia × 다나-파버 암연구소, 후성유전 항암제 바이오마커 규명 협력",
+      "title_en": "Aitia and Dana-Farber Cancer Institute to Collaborate on Biomarkers for Epigenetic Cancer Therapies",
+      "title_ja": "Aitiaとダナ・ファーバー癌研究所、エピジェネティック抗癌剤のバイオマーカー特定で協力",
+      "summary_ko": "인과 AI 기업 Aitia와 다나-파버 암연구소는 교모세포종·췌장암·대장암 환자 샘플을 활용해 BET, EZH2, HDAC6, PRMT5 등 후성유전학 표적 항암제의 반응 바이오마커와 내성 기전을 규명하기 위한 연구 협력을 체결했습니다.",
+      "summary_en": "Causal AI company Aitia and Dana-Farber Cancer Institute have entered a research collaboration using glioblastoma, pancreatic and colorectal cancer patient samples to identify response biomarkers and resistance mechanisms for epigenetic therapies targeting BET, EZH2, HDAC6 and PRMT5.",
+      "summary_ja": "因果AI企業Aitiaとダナ・ファーバー癌研究所は、膠芽腫・膵臓癌・大腸癌の患者サンプルを用いて、BET、EZH2、HDAC6、PRMT5などエピジェネティック標的抗癌剤の反応バイオマーカーと耐性機構を解明する研究協力を締結しました。",
+      "source_name": "Aitia",
+      "source_url": "https://www.aitia.com/aitia-enters-research-collaboration-to-identify-patient-response-biomarkers-to-epigenetics-based-treatments-for-multiple-cancers/",
+      "featured": false
     }
   ],
-  "korea_items": []
+  "korea_items": [
+    {
+      "id": "kr-2026-12-28-nrf-biomedi-amendment",
+      "region": "kr",
+      "country_code": "KR",
+      "country_label": "한국",
+      "category": "funding",
+      "category_label": "지원사업",
+      "date": "2026-12-28",
+      "title": "과기정통부·NRF 2027 바이오·의료기술개발 1차 수정 공고",
+      "title_en": "MSIT & NRF Release Amended 1st Call for 2027 Bio & Medical Technology Development Program",
+      "title_ja": "韓国科技情通部・NRF、2027年バイオ・医療技術開発1次公募の修正公告",
+      "summary_ko": "RFP명 오류 정정, 위탁과제 범위 명확화, 연구개발계획서 전체 분량 제한 삭제가 반영됐습니다(접수 마감 2027-01-26, '후성유전' 명시 RFP 2건 포함).",
+      "summary_en": "The amended notice corrects an RFP title error, clarifies the scope of subcontracted tasks, and removes the overall page limit on research proposals (applications due January 26, 2027; includes two RFPs explicitly referencing epigenetics).",
+      "summary_ja": "RFP名の誤記訂正、委託課題範囲の明確化、研究開発計画書全体の分量制限撤廃が反映されました（応募締切2027-01-26、『エピジェネティクス』明記RFP 2件を含む）。",
+      "source_name": "과학기술정보통신부",
+      "source_url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=100&mId=311&mPid=121&nttSeqNo=3186935&sCode=user",
+      "featured": false
+    }
+  ]
 }
