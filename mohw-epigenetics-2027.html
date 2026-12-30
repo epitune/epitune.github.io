@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>2027 보건복지부 R&amp;D 통합공고 · 후성유전체 분야 요약 | EPITUNE</title>
+<meta name="description" content="2027년도 제1차 보건의료기술 연구개발사업 통합공고(보건복지부공고 제2026-1058호) 중 후성유전체 편집·제어 직결 RFP 12-1·12-2와 인접 RFP 18-1, 참고 RFP를 정리한 공유용 요약 페이지입니다.">
+<meta name="theme-color" content="#F5F7FC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1020" media="(prefers-color-scheme: dark)">
+<style>
+:root{
+  color-scheme: light dark;
+  --paper:#F5F7FC; --card:#FFFFFF; --card-2:#EDF1FA;
+  --ink:#0B1020; --ink-2:#4A5471; --ink-3:#697492;
+  --line:rgba(11,16,32,.14); --line-strong:rgba(11,16,32,.44);
+  --indigo:#312E81; --violet:#7C3AED; --cyan:#0E7490;
+  --accent:#5B21B6; --accent-bg:rgba(91,33,182,.07);
+  --cyan-bg:rgba(14,116,144,.07);
+  --hot:#B91C1C; --hot-bg:rgba(185,28,28,.07);
+  --ok:#047857; --ok-bg:rgba(4,120,87,.07);
+  --grad:linear-gradient(90deg,#312E81 0%,#7C3AED 50%,#06B6D4 100%);
+  --shadow:0 1px 0 rgba(11,16,32,.04);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#0B1020; --card:#131B36; --card-2:#1A2445;
+    --ink:#EEF2FF; --ink-2:#A8B3D4; --ink-3:#8591B4;
+    --line:rgba(199,210,254,.18); --line-strong:rgba(199,210,254,.45);
+    --indigo:#A5B4FC; --violet:#C4B5FD; --cyan:#67E8F9;
+    --accent:#C4B5FD; --accent-bg:rgba(196,181,253,.10);
+    --cyan-bg:rgba(103,232,249,.10);
+    --hot:#FCA5A5; --hot-bg:rgba(252,165,165,.10);
+    --ok:#6EE7B7; --ok-bg:rgba(110,231,183,.10);
+    --grad:linear-gradient(90deg,#C7D2FE 0%,#A78BFA 50%,#22D3EE 100%);
+    --shadow:0 1px 0 rgba(0,0,0,.25);
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  background-image:radial-gradient(1000px 420px at 50% -140px,rgba(124,58,237,.09),transparent 70%);
+  font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;
+  font-size:15px;line-height:1.58;word-break:keep-all;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;
+  padding-bottom:calc(28px + env(safe-area-inset-bottom));
+}
+@media (prefers-color-scheme: dark){
+  body{background-image:radial-gradient(1000px 420px at 50% -140px,rgba(124,58,237,.22),transparent 70%)}
+}
+.wrap{width:100%;max-width:860px;margin:0 auto;padding:0 18px}
+a{color:var(--accent);text-underline-offset:2px;overflow-wrap:anywhere}
+.nw{white-space:nowrap}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+header{padding-top:calc(env(safe-area-inset-top) + 18px)}
+.mast{
+  display:flex;justify-content:space-between;align-items:baseline;gap:10px;
+  font-family:'Barlow Condensed','Pretendard',sans-serif;font-size:11.5px;letter-spacing:.09em;
+  color:var(--ink-2);text-transform:uppercase;border-bottom:1px solid var(--line-strong);padding-bottom:8px;
+}
+.mast > span:first-child{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.mast > span:last-child{white-space:nowrap}
+.kicker{
+  margin-top:18px;font-family:'Barlow Condensed','Pretendard',sans-serif;font-weight:700;
+  font-size:12.5px;letter-spacing:.15em;color:var(--accent);
+}
+h1{
+  margin:6px 0 8px;font-size:clamp(24px,6.2vw,35px);line-height:1.22;letter-spacing:-.025em;font-weight:800;
+}
+h1 .accent{
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lede{margin:0 0 10px;font-size:14px;color:var(--ink-2);line-height:1.62}
+.idbar{
+  display:flex;flex-wrap:wrap;gap:6px 8px;margin:10px 0 0;
+  font-family:'JetBrains Mono','Pretendard',monospace;font-size:11px;color:var(--ink-2);
+}
+.idbar span{
+  padding:4px 8px;border:1px solid var(--line);border-radius:2px;background:var(--card);
+  max-width:100%;overflow-wrap:anywhere;
+}
+.rule{height:4px;background:var(--grad);border-radius:2px;margin:16px 0 0}
+
+.schedule{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 0;
+}
+@media (min-width:720px){.schedule{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tl-chip{
+  display:flex;flex-direction:column;gap:2px;min-width:0;
+  background:var(--card);border:1px solid var(--line);border-top:2px solid var(--indigo);
+  border-radius:2px;padding:9px 11px 10px;box-shadow:var(--shadow);
+}
+.tl-chip .k{
+  font-family:'Barlow Condensed','Pretendard',sans-serif;font-weight:700;font-size:10.5px;
+  letter-spacing:.08em;color:var(--ink-2);text-transform:uppercase;
+}
+.tl-chip b{font-size:13.5px;line-height:1.35;letter-spacing:-.01em;overflow-wrap:anywhere}
+.tl-chip em{font-style:normal;font-size:10.5px;font-weight:700;color:var(--accent);margin-left:2px}
+.tl-chip.urgent{border-color:var(--violet);border-top-color:var(--violet);background:var(--accent-bg)}
+.tl-chip.urgent b{color:var(--accent)}
+.tl-chip.scope{border-top-color:var(--cyan)}
+.sched-note{
+  margin:8px 0 0;font-size:11.5px;line-height:1.58;color:var(--ink-2);
+}
+
+.sec{margin-top:34px}
+.sec-head{
+  display:flex;align-items:flex-start;gap:11px;
+  padding-bottom:9px;border-bottom:1px solid var(--line-strong);margin-bottom:13px;
+}
+.sec-no{
+  flex:none;font-family:'Barlow Condensed','Pretendard',sans-serif;font-weight:700;
+  font-size:30px;line-height:1;letter-spacing:.02em;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;
+  transform:translateY(-1px);
+}
+.sec-head h2{margin:0;font-size:clamp(19px,4.5vw,24px);line-height:1.28;letter-spacing:-.02em;font-weight:800}
+.sec-head .sub{margin:3px 0 0;font-size:12px;color:var(--ink-2);line-height:1.5}
+.sec-lede{margin:0 0 11px;font-size:13.5px;line-height:1.62;color:var(--ink-2)}
+.sec-lede strong{color:var(--ink)}
+
+.warn{
+  border:1px solid rgba(185,28,28,.25);border-left:3px solid var(--hot);
+  background:var(--hot-bg);border-radius:2px;padding:10px 12px;margin:0 0 12px;
+  font-size:12.5px;line-height:1.62;color:var(--ink-2);
+}
+.warn b{color:var(--ink)}
+@media (prefers-color-scheme: dark){.warn{border-color:rgba(252,165,165,.3)}}
+.note{
+  border:1px solid var(--line);border-radius:2px;background:var(--card-2);
+  padding:9px 11px;margin:10px 0 0;font-size:12.2px;line-height:1.6;color:var(--ink-2);
+}
+.note b{color:var(--ink)}
+.epi-note{
+  border:1px solid rgba(14,116,144,.25);border-left:3px solid var(--cyan);
+  background:var(--cyan-bg);border-radius:2px;padding:10px 12px;margin:10px 0 12px;
+  font-size:12.4px;line-height:1.62;color:var(--ink-2);
+}
+.epi-note b{color:var(--ink)}
+@media (prefers-color-scheme: dark){.epi-note{border-color:rgba(103,232,249,.28)}}
+
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0 14px}
+.duo-card{
+  display:flex;flex-direction:column;gap:2px;min-width:0;
+  background:var(--card);border:1px solid var(--line);border-top:3px solid var(--violet);
+  border-radius:2px;padding:10px 11px;text-decoration:none;color:var(--ink);
+  transition:border-color .15s ease,transform .15s ease;
+}
+.duo-card.cyan{border-top-color:var(--cyan)}
+.duo-card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.duo-card .id{
+  font-family:'Barlow Condensed','Pretendard',sans-serif;font-weight:700;font-size:12.5px;
+  letter-spacing:.07em;color:var(--accent);
+}
+.duo-card.cyan .id{color:var(--cyan)}
+.duo-card b{font-size:14.5px;line-height:1.3;letter-spacing:-.01em}
+.duo-card span{font-size:11.5px;line-height:1.45;color:var(--ink-2);overflow-wrap:anywhere}
+
+.rfp-card{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--violet);
+  border-radius:3px;padding:15px 15px 14px;margin-top:13px;box-shadow:var(--shadow);
+  scroll-margin-top:16px;
+}
+.rfp-card.is-cyan{border-left-color:var(--cyan)}
+.rfp-card.is-indigo{border-left-color:var(--indigo)}
+.rfp-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px}
+.rfp-no{
+  font-family:'Barlow Condensed','Pretendard',sans-serif;font-weight:700;font-size:13px;
+  letter-spacing:.08em;padding:2px 7px;border-radius:2px;background:var(--ink);color:var(--paper);
+}
+.pill{
+  font-size:10.5px;font-weight:700;line-height:1.4;letter-spacing:.02em;
+  padding:2px 7px;border:1px solid var(--line-strong);border-radius:2px;color:var(--ink-2);
+  background:var(--card);max-width:100%;overflow-wrap:anywhere;
+}
+.pill.violet{border-color:var(--violet);color:var(--accent);background:var(--accent-bg)}
+.pill.cyan{border-color:var(--cyan);color:var(--cyan);background:var(--cyan-bg)}
+.pill.hot{border-color:var(--hot);color:var(--hot);background:var(--hot-bg)}
+.rfp-card h3{
+  margin:2px 0 6px;font-size:clamp(17px,4.1vw,20px);line-height:1.36;letter-spacing:-.015em;font-weight:800;
+}
+.purpose{margin:0 0 12px;font-size:13.4px;line-height:1.62;color:var(--ink-2)}
+.purpose strong{color:var(--ink)}
+
+.facts{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0;
+}
+@media (max-width:520px){.facts{grid-template-columns:minmax(0,1fr)}}
+.fact{
+  min-width:0;border:1px solid var(--line);border-radius:2px;padding:8px 10px 9px;
+  background:var(--card-2);
+}
+.fact dt{
+  font-size:10.5px;font-weight:700;letter-spacing:.03em;color:var(--ink-2);margin:0 0 2px;line-height:1.4;
+}
+.fact dd{margin:0;font-size:12.8px;line-height:1.55;color:var(--ink);overflow-wrap:anywhere}
+.fact dd strong{font-weight:800}
+.fact.hl{border-color:var(--violet);background:var(--accent-bg)}
+.fact.hl dt{color:var(--accent)}
+.fact.hl dd strong{font-size:14.5px;letter-spacing:-.01em}
+.fact.cyan.hl{border-color:var(--cyan);background:var(--cyan-bg)}
+.fact.cyan.hl dt{color:var(--cyan)}
+.muted{font-size:11.5px;font-weight:500;color:var(--ink-2)}
+
+.rfp-card h4{
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:14px 0 6px;
+  font-size:13.5px;font-weight:800;letter-spacing:-.01em;line-height:1.4;color:var(--ink);
+}
+.rfp-card h4::before{
+  content:"";width:7px;height:7px;border-radius:50%;background:var(--grad);flex:none;
+}
+.req{
+  font-size:10px;font-weight:700;letter-spacing:.02em;color:var(--ink-2);
+  border:1px solid var(--line-strong);border-radius:2px;padding:1px 5px;line-height:1.4;
+}
+ul.bullets,ol.goals{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+ul.bullets li{
+  position:relative;padding-left:11px;font-size:12.8px;line-height:1.6;color:var(--ink-2);overflow-wrap:anywhere;
+}
+ul.bullets li::before{
+  content:"";position:absolute;left:0;top:.64em;width:4px;height:4px;border-radius:50%;
+  background:var(--accent);transform:translateY(-50%);
+}
+ul.bullets li strong{color:var(--ink);font-weight:700}
+.rfp-card.is-cyan ul.bullets li::before{background:var(--cyan)}
+.rfp-card.is-indigo ul.bullets li::before{background:var(--indigo)}
+ol.goals{counter-reset:goal}
+ol.goals li{
+  counter-increment:goal;position:relative;padding-left:22px;font-size:12.8px;line-height:1.58;
+  color:var(--ink-2);overflow-wrap:anywhere;
+}
+ol.goals li::before{
+  content:counter(goal);position:absolute;left:0;top:1px;width:15px;height:15px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;color:var(--accent);
+  background:var(--accent-bg);border:1px solid var(--line-strong);line-height:1;
+}
+ol.goals li strong{color:var(--ink)}
+
+.eval-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px}
+.eval-row span{
+  font-size:11.3px;line-height:1.45;color:var(--ink-2);border:1px solid var(--line);
+  border-radius:2px;padding:3px 7px;background:var(--card);overflow-wrap:anywhere;
+}
+.eval-row b{color:var(--ink);font-weight:700}
+
+.contact{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;
+  margin-top:11px;padding:9px 11px;border:1px solid var(--line);border-radius:2px;background:var(--card-2);
+}
+@media (max-width:480px){
+  .contact{grid-template-columns:minmax(0,1fr)}
+  .contact .c-item + .c-item{border-top:1px solid var(--line);padding-top:6px}
+}
+.contact .c-item{display:flex;flex-direction:column;gap:1px;min-width:0}
+.contact .c-role{font-size:10.3px;font-weight:700;letter-spacing:.03em;color:var(--ink-2)}
+.contact .c-val{font-size:12.8px;font-weight:700;color:var(--ink);line-height:1.45}
+.contact .c-val a{text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap}
+.contact .c-val a:hover{text-decoration:underline}
+
+.special{
+  margin-top:11px;padding-top:9px;border-top:1px dashed var(--line);
+  font-size:12.1px;line-height:1.6;color:var(--ink-2);
+}
+.special b{color:var(--ink)}
+.special p{margin:0 0 4px}
+.special p:last-child{margin-bottom:0}
+
+.stage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:11px 0 0}
+@media (max-width:560px){.stage-grid{grid-template-columns:minmax(0,1fr)}}
+.stage{
+  min-width:0;border:1px solid var(--line);border-radius:2px;padding:10px 11px 11px;background:var(--card-2);
+}
+.stage.s2{border-color:var(--indigo);background:rgba(49,46,129,.055)}
+@media (prefers-color-scheme: dark){.stage.s2{background:rgba(165,180,252,.08)}}
+.stage-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 6px}
+.stage-name{font-size:12px;font-weight:800;color:var(--indigo);letter-spacing:.01em}
+.stage.s2 .stage-name{color:var(--accent)}
+.stage-period{font-family:'JetBrains Mono',monospace;font-size:10.3px;color:var(--ink-2);white-space:nowrap}
+.stage-amount{font-size:14.5px;font-weight:800;line-height:1.4;margin:4px 0 3px;letter-spacing:-.01em}
+.stage-desc{font-size:12px;line-height:1.58;color:var(--ink-2)}
+.stage-desc strong{color:var(--ink)}
+
+.ref-list{display:flex;flex-direction:column;gap:8px}
+.ref{
+  background:var(--card);border:1px solid var(--line);border-left:3px solid var(--cyan);
+  border-radius:2px;padding:10px 12px 10px;box-shadow:var(--shadow);
+}
+.ref-top{display:flex;flex-wrap:wrap;align-items:center;gap:5px 7px;margin-bottom:2px}
+.ref-id{
+  font-family:'Barlow Condensed','Pretendard',sans-serif;font-weight:700;font-size:12.5px;
+  letter-spacing:.07em;color:var(--ink);
+}
+.ref h3{display:inline;font-size:14px;font-weight:800;line-height:1.4;margin:0;letter-spacing:-.01em}
+.ref p{margin:4px 0 0;font-size:12.3px;line-height:1.58;color:var(--ink-2)}
+.ref p strong{color:var(--ink)}
+
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:14px}
+@media (max-width:520px){.links{grid-template-columns:minmax(0,1fr)}}
+.btn{
+  position:relative;display:flex;flex-direction:column;gap:2px;min-width:0;
+  padding:12px 34px 12px 13px;border:1px solid var(--line-strong);border-radius:3px;
+  background:var(--card);text-decoration:none;color:var(--ink);box-shadow:var(--shadow);
+  transition:border-color .15s ease,transform .15s ease;
+}
+.btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+.btn .btn-k{font-size:10.3px;font-weight:700;letter-spacing:.06em;color:var(--accent)}
+.btn .btn-t{font-size:15px;font-weight:800;line-height:1.35;letter-spacing:-.01em}
+.btn .btn-u{font-family:'JetBrains Mono',monospace;font-size:10px;line-height:1.45;color:var(--ink-2);overflow-wrap:anywhere}
+.btn .arrow{position:absolute;right:12px;top:12px;font-size:15px;font-weight:700;color:var(--accent)}
+
+.sources{
+  margin-top:16px;border-top:1px solid var(--line-strong);padding-top:12px;
+  font-size:11.5px;line-height:1.68;color:var(--ink-2);
+}
+.sources h2{margin:0 0 6px;font-size:13px;font-weight:800;letter-spacing:.01em;color:var(--ink)}
+.sources ul{margin:0 0 7px;padding-left:15px}
+.sources li{margin:0 0 3px;overflow-wrap:anywhere}
+.sources b{color:var(--ink)}
+.sources .fine{margin:0;font-size:11px;color:var(--ink-3)}
+.foot-mark{
+  display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:18px;
+  padding-top:8px;border-top:1px solid var(--line);
+  font-family:'Barlow Condensed','Pretendard',sans-serif;font-size:11px;letter-spacing:.09em;
+  color:var(--ink-2);text-transform:uppercase;
+}
+@media (max-width:420px){
+  .rfp-card{padding:14px 12px 13px}
+  .sec-no{font-size:26px}
+  .duo-card{padding:9px 9px}
+  .duo-card b{font-size:13.5px}
+  .tl-chip{padding:8px 9px 9px}
+  .tl-chip b{font-size:12.8px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="mast">
+      <span>EPITUNE — RFP BRIEF</span>
+      <span>2026.12.31 KST</span>
+    </div>
+    <div class="kicker">MOHW R&amp;D 2027 · EPIGENETICS</div>
+    <h1>2027 보건복지부 R&amp;D 통합공고 · <span class="accent">후성유전체 분야 요약</span></h1>
+    <p class="lede">2027년도 제1차 보건의료기술 연구개발사업 신규지원 대상과제 통합공고에서 <strong>후성유전체 편집·제어 직결 <span class="nw">RFP 12-1·12-2</span></strong>와 <span class="nw">인접 RFP 18-1</span>을 첨부 RFP PDF 원문으로 확인해 정리했습니다. 참고 연계 RFP 4건은 한 줄로 덧붙였습니다.</p>
+    <div class="idbar">
+      <span>보건복지부공고 제2026-1058호</span>
+      <span>보건복지부 · 한국보건산업진흥원(KHIDI)</span>
+      <span>기준일 2026-12-31</span>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <section aria-label="핵심 일정">
+    <div class="schedule">
+      <div class="tl-chip">
+        <span class="k">공고일</span>
+        <b>2026-12-30</b>
+      </div>
+      <div class="tl-chip">
+        <span class="k">IRIS 전산입력 개시</span>
+        <b>2027-01-07<em>예정</em></b>
+      </div>
+      <div class="tl-chip urgent">
+        <span class="k">접수 마감</span>
+        <b>2027-01-29(금) 14:00</b>
+      </div>
+      <div class="tl-chip scope">
+        <span class="k">전체 규모</span>
+        <b>18개 사업 · 116개 과제<br>총 562억 원</b>
+      </div>
+    </div>
+    <p class="sched-note">연구책임자 과제신청(전산입력)과 주관연구개발기관 검토·승인 모두 <strong>2027-01-29(금) 14:00</strong> 동시 마감입니다. RFP 15-1(최고급 해외인재 유치)만 2027-02-25(목) 14:00 마감입니다. IRIS 전산입력 개시일은 IRIS 공고 페이지에 &lsquo;2027년 1월 7일 예정&rsquo;으로 표기되어 있습니다.</p>
+  </section>
+
+  <section class="sec" id="epigenetics">
+    <div class="sec-head">
+      <span class="sec-no">01</span>
+      <div>
+        <h2>후성유전체 편집·제어 직결 RFP</h2>
+        <p class="sub">RFP 12-1 · 12-2 — 유전자, RNA 및 후성유전체 편집기술 기반의 유전자치료제 개발 사업</p>
+      </div>
+    </div>
+    <p class="sec-lede">두 RFP 모두 <strong>유전자·RNA·후성유전체 편집·제어 기술이 적용된 유전자치료제</strong>를 대상으로 합니다. 12-1은 임상 진입 전 최적화·비임상·CMC, 12-2는 GLP 비임상·GMP 임상시료·IND 승인 단계입니다.</p>
+    <div class="warn"><b>후성유전체 범위 주의</b> — DNA 메틸화·히스톤 변형 등 유전자 발현에 영향을 미치는 후성적 변화를 조절해 질병을 치료하는 기술 기반의 유전자치료제가 대상입니다. <b>저분자 화합물을 이용한 후성유전체 제어 기술은 제외</b>되며, 편집·제어 과정 없이 외부에서 도입한 유전물질(DNA·RNA)이 직접 효능을 내는 유전자치료제나 단순 전달기술 연구도 지원 범위가 아닙니다.</div>
+
+    <div class="duo" aria-label="12-1과 12-2 비교">
+      <a class="duo-card" href="#r12-1">
+        <span class="id">RFP 12-1</span>
+        <b>임상 최적화</b>
+        <span>TRL 3~5 · 비임상·CMC 최적화</span>
+        <span>연 5억 원 이내 · 후성유전체 1개</span>
+      </a>
+      <a class="duo-card cyan" href="#r12-2">
+        <span class="id">RFP 12-2</span>
+        <b>임상 지원</b>
+        <span>TRL 5~6 · GLP·GMP·IND</span>
+        <span>연 10억 원 이내 · 2개</span>
+      </a>
+    </div>
+
+    <article class="rfp-card" id="r12-1">
+      <div class="rfp-top">
+        <span class="rfp-no">RFP 12-1</span>
+        <span class="pill violet">후성유전체 별도 1개</span>
+        <span class="pill">품목지정</span>
+        <span class="pill">기술료 X</span>
+      </div>
+      <h3>유전자, RNA 및 후성유전체 편집·제어 기술 기반의 유전자치료제 임상 최적화 연구</h3>
+      <p class="purpose">유전자, RNA 및 후성유전체 편집·제어 기술을 적용한 차세대 유전자치료제의 <strong>임상 진입 가속화</strong> 지원. 후보물질 확보 후 비임상 안전성·유효성 검증과 파일럿 규모 CMC까지 수행하는 최적화 단계입니다.</p>
+
+      <dl class="facts">
+        <div class="fact hl">
+          <dt>지원 규모 · 후성유전체 분야</dt>
+          <dd><strong>연 5억 원 이내</strong> (1차년도 3.75억 원 이내)<br>지원기간 <strong>3년 이내</strong></dd>
+        </div>
+        <div class="fact hl">
+          <dt>선정 예정 과제 수</dt>
+          <dd><strong>후성유전체 1개</strong><br><span class="muted">유전자·RNA 분야 3개 별도 (기간·금액 동일)</span></dd>
+        </div>
+        <div class="fact">
+          <dt>1차년도 기간</dt>
+          <dd>9개월 이내 · 연구비도 9개월 이내 기준 지급</dd>
+        </div>
+        <div class="fact">
+          <dt>TRL · 공모 방식</dt>
+          <dd>의약품 TRL 3~5 · 품목지정</dd>
+        </div>
+        <div class="fact">
+          <dt>과제 구성 요건</dt>
+          <dd>① 주관 단독 또는 ② 주관+공동 <span class="muted">(컨소시엄 불가)</span></dd>
+        </div>
+        <div class="fact">
+          <dt>주관 자격</dt>
+          <dd>산·학·연·병 모두 가능</dd>
+        </div>
+      </dl>
+
+      <div class="note"><b>기업 참여 공통 요건</b> — 기업이 주관·공동·위탁연구개발기관이면 접수 마감일 이전 <strong>기업부설연구소</strong>를 보유해야 합니다(연구개발전담부서 불인정).</div>
+
+      <h4>핵심 연구 내용</h4>
+      <ul class="bullets">
+        <li><strong>후보물질 확보</strong> — 표적 세포·조직·질환 기반 유전자치료제 개발 연구, 편집·제어 기술을 이용한 표적질환 치료 효능 연구</li>
+        <li><strong>임상 적합성 확보를 위한 최적화</strong> — 체내 안정성(Stability), 체내 안전성·유효성 최적화 기술, 전달체 최적화</li>
+        <li><strong>안전성·유효성 검증 (non-GLP)</strong> — 질환 맞춤형 동물모델 또는 그에 준하는 질환모델 확보, 작용기전·병리적 특성 연구, 단회/반복투여 독성·유전독성·발암성(종양원성)·생식발생독성·면역독성 등 치료제 특성에 맞는 시험 <strong>2종 이상</strong></li>
+        <li><strong>파일럿 규모 CMC 작성</strong> — 생산 최적화 기술 확보, 품질평가기준 수립</li>
+      </ul>
+
+      <h4>성과목표 <span class="req">5개 모두 달성</span></h4>
+      <ol class="goals">
+        <li>질환영역별 <strong>SCIE급 논문 게재 2건</strong> (JCR 기준 상위 10% 이상 저널, 편집·제어 기반 유전자치료제 개발 관련 내용 포함)</li>
+        <li><strong>특허출원 1건</strong></li>
+        <li><strong>실용화 성과 1건</strong> (기술이전, 창업, 사업화투자 실적, 매출 등)</li>
+        <li><strong>안전성·유효성 검증 결과보고서 각 1건</strong> (non-GLP, 식약처 기준에 맞는 평가 프로토콜·평가기준 수립 포함)</li>
+        <li><strong>파일럿 규모 CMC 결과보고서 1건</strong> (품질평가기준 포함)</li>
+      </ol>
+
+      <div class="eval-row">
+        <span>선정평가 <b>발표평가</b></span>
+        <span>계획서 <b>30페이지 이내</b> 권고(중형)</span>
+        <span>배점 <b>계획 60 · 역량 20 · 성과 20</b></span>
+        <span>평균 <b>70점 미만</b> 탈락</span>
+      </div>
+
+      <div class="contact">
+        <div class="c-item">
+          <span class="c-role">사업 안내 담당자</span>
+          <span class="c-val">전영신 <a href="tel:0437138653">043-713-8653</a></span>
+        </div>
+        <div class="c-item">
+          <span class="c-role">평가일정·절차 안내</span>
+          <span class="c-val">김주현 <a href="tel:0437138734">043-713-8734</a></span>
+        </div>
+      </div>
+
+      <div class="special">
+        <p><b>특기사항</b> — TPP(Target Product Profile) 반드시 제시 · 유전자치료제 안전성·유효성 평가기준을 연구개발계획서에 구체적으로 제시 · 식약처 규제정합성 검토 협조 및 다부처 협업 패키지 사업(&lsquo;유전자치료제 딥테크 연구개발지원사업&rsquo;) 연계·협력 · 연구데이터관리계획(DMP) 제출 및 CODA 등록.</p>
+      </div>
+    </article>
+
+    <article class="rfp-card is-cyan" id="r12-2">
+      <div class="rfp-top">
+        <span class="rfp-no">RFP 12-2</span>
+        <span class="pill cyan">임상 진입 · 2개</span>
+        <span class="pill">품목지정</span>
+        <span class="pill">기술료 X</span>
+      </div>
+      <h3>유전자, RNA 및 후성유전체 편집·제어 기술 기반의 유전자치료제 임상 지원</h3>
+      <p class="purpose">같은 기술 기반 차세대 유전자치료제의 <strong>임상 진입 지원</strong>. GLP 비임상시험, 임상용 시료 GMP 생산, IND 패키지 작성까지 임상시험계획 승인에 필요한 전주기를 지원합니다.</p>
+
+      <dl class="facts">
+        <div class="fact hl cyan">
+          <dt>지원 규모</dt>
+          <dd><strong>연 10억 원 이내</strong> (1차년도 7.5억 원 이내)<br>지원기간 <strong>3년 이내</strong></dd>
+        </div>
+        <div class="fact hl cyan">
+          <dt>선정 예정 과제 수</dt>
+          <dd><strong>2개</strong><br><span class="muted">단일 지원분야 · 후성유전체 별도 구분 없음</span></dd>
+        </div>
+        <div class="fact">
+          <dt>1차년도 기간</dt>
+          <dd>9개월 이내 · 연구비도 9개월 이내 기준 지급</dd>
+        </div>
+        <div class="fact">
+          <dt>TRL · 공모 방식</dt>
+          <dd>의약품 TRL 5~6 · 품목지정</dd>
+        </div>
+        <div class="fact">
+          <dt>과제 구성 요건</dt>
+          <dd>① 주관 단독 또는 ② 주관+공동 <span class="muted">(컨소시엄 불가)</span></dd>
+        </div>
+        <div class="fact">
+          <dt>주관 자격</dt>
+          <dd>산·학·연·병 모두 가능</dd>
+        </div>
+      </dl>
+
+      <div class="note"><b>추가 자격 요건</b> — 공고일 기준, <strong>주관연구개발기관 또는 공동연구개발기관이 원천특허기술을 확보</strong>해야 합니다(증빙: 원천기술 관련 특허출원증). 기업 참여 시 기업부설연구소 보유 요건은 12-1과 동일합니다.</div>
+
+      <h4>핵심 연구 내용</h4>
+      <ul class="bullets">
+        <li><strong>후보물질 최적화</strong> — 임상 진입을 위한 유전자치료제 후보물질 최적화</li>
+        <li><strong>GLP 비임상시험 및 CMC 자료 확보</strong> — GLP 기준 안전성·독성 평가, 질환모델을 통한 유효성 평가, 임상용 시료 GMP 생산 및 안정성 평가</li>
+        <li><strong>임상시험계획 신청·보완</strong> — 유전자치료제 정의·개발과정·생산공정·비임상 결과·Test Batch·원료의약품(DS)·완제의약품(DP) 정보를 포함한 CMC 작성, Pre-IND 상담, IND 패키지 작성</li>
+      </ul>
+
+      <h4>성과목표 <span class="req">5개 모두 달성</span></h4>
+      <ol class="goals">
+        <li>질환영역별 <strong>SCIE급 논문 게재 2건</strong> (JCR 기준 상위 10% 이상 저널, 편집·제어 기반 유전자치료제 개발 관련 내용 포함)</li>
+        <li><strong>특허등록 1건 또는 특허출원 2건 이상</strong></li>
+        <li><strong>임상용 시료 GMP 생산보고서 1건</strong></li>
+        <li><strong>GLP 비임상시험 결과보고서 1건</strong></li>
+        <li><strong>임상시험계획 승인 1건</strong></li>
+      </ol>
+
+      <div class="eval-row">
+        <span>선정평가 <b>발표평가</b></span>
+        <span>계획서 <b>50페이지 이내</b> 권고(대형)</span>
+        <span>배점 <b>계획 60 · 역량 20 · 성과 20</b></span>
+        <span>평균 <b>70점 미만</b> 탈락</span>
+      </div>
+
+      <div class="contact">
+        <div class="c-item">
+          <span class="c-role">사업 안내 담당자</span>
+          <span class="c-val">전영신 <a href="tel:0437138653">043-713-8653</a></span>
+        </div>
+        <div class="c-item">
+          <span class="c-role">평가일정·절차 안내</span>
+          <span class="c-val">김주현 <a href="tel:0437138734">043-713-8734</a></span>
+        </div>
+      </div>
+
+      <div class="special">
+        <p><b>특기사항</b> — 타겟 질환과 유병률에 따른 적합한 목표·임상 진입 계획을 연구개발계획서에 구체적으로 제시 · 식약처 규제정합성 사업 참여 권장 · 2차년도 과제 중간점검을 위한 전문가 검토(필요시 현장실사) 대응 권고 · 연구데이터관리계획(DMP) 제출 및 CODA 등록. 후성유전체 범위 제한(저분자 화합물 제외, 단순 전달기술 제외)은 12-1과 동일합니다.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="sec" id="aging">
+    <div class="sec-head">
+      <span class="sec-no">02</span>
+      <div>
+        <h2>인접 RFP — 항노화·역노화 재생의료</h2>
+        <p class="sub">RFP 18-1 — 항노화 및 역노화 재생의료 중개임상연구 사업</p>
+      </div>
+    </div>
+    <p class="sec-lede">노화 지연·억제 또는 역노화를 유도하는 첨단기술이 적용된 <strong>세포치료제·유전자치료제</strong>의 기술개발과 임상 진입을 지원합니다. 유전자치료제 기술 범위 예시에 <strong>후성유전학적 변이 조절 기술</strong>이 포함되고, 1단계 성과목표의 노화 바이오지표에 <strong>후성유전적 변성(Epigenetic Alterations)</strong>이 들어 있습니다.</p>
+
+    <article class="rfp-card is-indigo" id="r18-1">
+      <div class="rfp-top">
+        <span class="rfp-no">RFP 18-1</span>
+        <span class="pill violet">혁신도전형 · 경쟁형</span>
+        <span class="pill">품목지정</span>
+        <span class="pill">기술료 O</span>
+      </div>
+      <h3>항노화 및 역노화 재생의료 중개임상연구</h3>
+      <p class="purpose">1단계(3년)에서 비임상·후보물질 확보와 노화개선 기전 규명을 수행하고, 단계평가 상대평가를 통과한 과제만 2단계(3년)에서 GLP 독성·CMC·IND 승인에 도전하는 <strong>총 6년(3+3) 경쟁형 R&amp;D</strong>입니다.</p>
+
+      <div class="stage-grid">
+        <div class="stage">
+          <div class="stage-h">
+            <span class="stage-name">1단계 · 비임상</span>
+            <span class="stage-period">'27.4 ~ '29.12</span>
+          </div>
+          <div class="stage-amount">연 7억 원 이내 <span class="muted">(1차년도 5.25억 원 이내)</span></div>
+          <div class="stage-desc"><strong>3년 이내 · 3개 과제</strong> — 세포치료제·유전자치료제 후보물질 확보, 노화개선 기전 규명, 노화 동물모델 등 비임상 평가모델에서 효과 입증</div>
+        </div>
+        <div class="stage s2">
+          <div class="stage-h">
+            <span class="stage-name">2단계 · 임상시험계획 승인</span>
+            <span class="stage-period">'30.1 ~ '32.12</span>
+          </div>
+          <div class="stage-amount">연 21억 원 이내</div>
+          <div class="stage-desc"><strong>3년 이내 · 1개 과제</strong> — 단계평가 상대평가로 3개 중 1개 지원. GLP 독성시험 완료, CMC 수립, IND 신청 및 승인</div>
+        </div>
+      </div>
+
+      <dl class="facts" style="margin-top:9px">
+        <div class="fact">
+          <dt>1차년도 기간</dt>
+          <dd>9개월 이내 · 연구비도 9개월 이내 기준 지급</dd>
+        </div>
+        <div class="fact">
+          <dt>TRL · 공모유형</dt>
+          <dd>의약품 TRL 3~5 · 품목지정 · 혁신도전형(APRO) R&amp;D</dd>
+        </div>
+        <div class="fact">
+          <dt>과제 구성 요건</dt>
+          <dd>① 주관 단독 또는 ② 주관+공동 <span class="muted">(컨소시엄 불가)</span></dd>
+        </div>
+        <div class="fact">
+          <dt>주관 자격</dt>
+          <dd>산·학·연·병 모두 가능하나 <strong>기업 참여 필수</strong></dd>
+        </div>
+        <div class="fact" style="grid-column:1/-1">
+          <dt>임상의 필수 구성</dt>
+          <dd>주관 또는 공동연구책임자로 <strong>임상의 1인 이상</strong> 필수 — 임상수련 과정을 마치고 진료업무가 있는 M.D.·D.D.S. (진단검사의학과·핵의학과·영상의학과·병리과 포함)</dd>
+        </div>
+      </dl>
+
+      <div class="epi-note">
+        <b>후성유전 접점</b> — ① 유전자치료제 기술 예시의 &lsquo;노화기능조절유도기술&rsquo;에 <strong>후성유전학적 변이 조절 기술</strong>이 포함됩니다. ② 1단계 성과목표의 노화 바이오지표는 기전·분자수준(Hallmarks of Aging) 1~8번 중 2개 이상, 9~12번 중 1개 이상, 인체기능적 관점 1~5번 중 전신 또는 특정 조직 관련 기능 3개 이상을 설정해야 하며, 이 중 3번 지표가 <strong>후성유전적 변성(Epigenetic Alterations)</strong>입니다.
+      </div>
+
+      <h4>성과목표 <span class="req">단계별 모두 달성</span></h4>
+      <ul class="bullets">
+        <li><strong>1단계</strong> — ① 정량적 항노화·역노화 유효성 지표 및 프로토콜 수립 ② 작용기전·약리효능 보고서 1건 ③ JCR 상위 10% 이내 논문 1편 이상 게재완료 또는 게재승인 ④ 원천기술 기반 특허 포트폴리오 구축·전략보고서 1건 ⑤ 삼극특허출원 1건 이상 ⑥ 규제기관(MFDS·FDA·PMDA 등) 사전상담 보고서 1건 ⑦ IND 신청 통합전략계획서 1부</li>
+        <li><strong>2단계</strong> — ① 임상시험계획(IND) 신청 및 승인 ② JCR 상위 10% 이내 논문 2편 이상 ③ 삼극특허등록 1건 ④ 기술이전 또는 공동개발 연계협의 완료 1건 이상</li>
+      </ul>
+
+      <div class="eval-row">
+        <span>선정평가 <b>발표평가</b></span>
+        <span>계획서 <b>100페이지 이내</b> 권고(연합형)</span>
+        <span>배점 <b>계획 65 · 역량 25 · 성과 10</b></span>
+        <span>평균 <b>70점 미만</b> 탈락</span>
+      </div>
+
+      <div class="contact">
+        <div class="c-item">
+          <span class="c-role">사업 안내 담당자</span>
+          <span class="c-val">장희영 <a href="tel:0437138651">043-713-8651</a></span>
+        </div>
+        <div class="c-item">
+          <span class="c-role">평가일정·절차 안내</span>
+          <span class="c-val">김연준 <a href="tel:0437138735">043-713-8735</a></span>
+        </div>
+      </div>
+
+      <div class="special">
+        <p><b>특기사항</b> — 자가세포 분리·배양을 통한 세포치료제, 저분자화합물·단백질(항체 포함) 기반 의약품은 지원 범위 제외 · 노화 자체를 지연·억제하는 치료제가 목표이며, 노화로 인해 발생하는 단일 질환 치료제만을 목표로 하는 과제는 제외 · 연구개발계획서에 총 6년 연구개발계획과 외부 자문단 구성·운영계획 포함 · 기술체계검토위원회(TARB) 관리 · DMP 제출 및 CODA 등록.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="sec" id="reference">
+    <div class="sec-head">
+      <span class="sec-no">03</span>
+      <div>
+        <h2>참고 연계 RFP</h2>
+        <p class="sub">한 줄 요약 — 2-1 · 4-1 · 9-1 · 14-2</p>
+      </div>
+    </div>
+
+    <div class="ref-list">
+      <div class="ref">
+        <div class="ref-top">
+          <span class="ref-id">RFP 2-1</span>
+          <h3>K-신약개발 플랫폼 고도화 지원</h3>
+          <span class="pill">TRL 3~5</span>
+        </div>
+        <p><strong>플랫폼 기술을 보유한 기업(주관)만 신청 가능</strong> · 3년(2+1) 이내 · 연 15억 원 이내(1차년도 11.25억 원 이내) · 5개 과제 · 주관 또는 주관+공동.</p>
+      </div>
+
+      <div class="ref">
+        <div class="ref-top">
+          <span class="ref-id">RFP 4-1</span>
+          <h3>구조기반 AI 저분자 신약후보물질 발굴</h3>
+          <span class="pill">TRL 3~4</span>
+        </div>
+        <p><strong>AI 신약개발 플랫폼 보유 기업(주관) + 제약바이오기업 1개 이상 공동 필수</strong> · 3년 이내 · 연 8억 원 이내(1차년도 6억 원 이내) · 2개 과제 · 주관+공동만 가능.</p>
+      </div>
+
+      <div class="ref">
+        <div class="ref-top">
+          <span class="ref-id">RFP 9-1</span>
+          <h3>보건의료 R&amp;D 핵심기술 Early Boost 사업</h3>
+          <span class="pill">TRL 3 이상</span>
+          <span class="pill hot">전용 별도 양식</span>
+        </div>
+        <p><strong>보건의료 R&amp;D 선행·수행 과제 기반 사업화 지원</strong> · 1단계 9개월 6천만 원 이내 20개 → 단계평가 후 2단계 24개월 5억 원 이내 8개(경쟁형) · 3년(1+2) 이내. <strong>RFP 9-1 전용 연구개발계획서 양식을 사용</strong>하며, 1단계는 컨설팅 전문기관을 위탁연구개발기관으로 매칭해야 합니다.</p>
+      </div>
+
+      <div class="ref">
+        <div class="ref-top">
+          <span class="ref-id">RFP 14-2</span>
+          <h3>유전자치료제 임상시료 생산 지원</h3>
+          <span class="pill">TRL 4~5</span>
+        </div>
+        <p><strong>국내 CDMO 기업을 공동연구개발기관으로 구성 필수</strong> · 바이러스성 2년 이내·연 22억 원 이내(1차년도 16.5억 원)·1개 / 비바이러스성 2년 이내·연 3억 원 이내(1차년도 2.25억 원)·1개 · 주관+공동.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="links">
+    <div class="sec-head">
+      <span class="sec-no">04</span>
+      <div>
+        <h2>공식 원문 링크</h2>
+        <p class="sub">공고문 · 첨부 RFP PDF · 보도자료</p>
+      </div>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025697" target="_blank" rel="noopener noreferrer">
+        <span class="btn-k">IRIS 공고 원문</span>
+        <span class="btn-t">범부처통합연구지원시스템 공고</span>
+        <span class="btn-u">iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025697</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="btn" href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796048" target="_blank" rel="noopener noreferrer">
+        <span class="btn-k">복지부 보도자료</span>
+        <span class="btn-t">총 562억 원 규모 116개 과제 모집</span>
+        <span class="btn-u">korea.kr/briefing/pressReleaseView.do?newsId=156796048</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="sources">
+    <h2>출처 · 확인 기준</h2>
+    <ul>
+      <li><b>공식 출처</b> — IRIS 공고 원문(<a href="https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025697">ancmId=025697</a>)의 첨부 3. 통합공고 과제제안요구서(RFP) PDF(pp. 59~65, 101~106), 첨부 1. 통합공고문, 첨부 2. 공고안내서, 첨부 4. 연구개발계획서 양식 파일 목록.</li>
+      <li><b>보도자료</b> — 대한민국 정책브리핑 &lsquo;복지부, 총 562억 원 규모 보건의료 연구개발사업 116개 과제 수행기관 모집&rsquo;(2026-12-30 게시).</li>
+      <li><b>확인 기준일</b> — 2026-12-31(KST). 위 RFP별 지원 규모·기간·과제 수·자격·성과목표·평가 기준·담당자 연락처는 첨부 RFP PDF 및 IRIS 공고 페이지에서 직접 확인한 값입니다.</li>
+      <li><b>변동·유의</b> — 연도별 예산 상황에 따라 연간 연구개발비가 변동될 수 있고, 선정평가계획 수립 시 일부 평가항목·배점·내용이 달라질 수 있습니다. 선정평가·결과 공고 등 추진 일정은 평가 진행상황에 따라 변동될 수 있습니다. IRIS 전산입력 개시일 2027-01-07은 IRIS 본문에 &lsquo;예정&rsquo;으로 표기된 값입니다.</li>
+      <li><b>미확인·재확인 필요</b> — RFP 15-1(최고급 해외인재 유치)은 마감일이 2027-02-25(목) 14:00으로 다릅니다. 신청 전 IRIS 공고 원문과 공고안내서의 최신 수정사항을 다시 확인해 주세요.</li>
+    </ul>
+    <p class="fine">이 페이지는 공고 내용을 빠르게 공유하기 위한 요약이며, 법적 효력이 있는 공고문은 IRIS 및 한국보건산업진흥원 원문입니다.</p>
+  </footer>
+
+  <div class="foot-mark">
+    <span>EPITUNE — MOHW 2027 EPIGENETICS BRIEF</span>
+    <span>noindex · 2026.12.31</span>
+  </div>
+
+</div>
+</body>
+</html>
